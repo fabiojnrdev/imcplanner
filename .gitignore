@@ -1,0 +1,4 @@
+# dados pessoais gerados pelo app
+dados/
+__pycache__/
+.pytest_cache/
